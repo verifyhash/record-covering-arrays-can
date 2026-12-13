@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-13T11:05:35Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The live ca-tools table (chrispbsmolen/ca-tools, table/ca_frame.csv, generated 2026-12-13) gives the best-known values. For CAN(4,k,4): 1129 for k≤36 (CPHF 3-stage, IM-TJ-AJ-AG 2018); 1170 for k=37–39; 1198 for k=40; 1218 for k=41–42 (Bai Xundi post-opt, entered 2026-12-08); 1250 for k=43; 1262 for k=44 (vandergalien, 2026-12-08); 1264 for k=45 (inherited from the k=50 entry). For CAN(5,15,3): 842 (CPHF 3-stage, TJ-IM), and the smallest archived explicit array is CA(864;5,16,3). I found no open or merged PR and no 2025–2026 preprint that ties or beats any of the 13 claimed bounds.",
+  "sources_checked": [
+    "https://github.com/chrispbsmolen/ca-tools (table/ca_frame.csv fetched live via GitHub API, generated 2026-12-13)",
+    "https://github.com/chrispbsmolen/ca-tools/pull/225 (Li Haoqian, merged 2026-12-09; no (4,k,4) k>=34 or (5,15,3) entries)",
+    "https://github.com/chrispbsmolen/ca-tools/pull/87 (laverdi-2026-11; no overlapping parameters)",
+    "https://github.com/chrispbsmolen/ca-tools/pull/255 (open PR, CA(380;4,39,3), different v)",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.4.4.html",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.5.3.html",
+    "https://arxiv.org/abs/1509.03547 (Maity-Akhtar-Chandrasekharan-Colbourn, strength-4 v=3)",
+    "https://arxiv.org/pdf/2510.13122 (strength-4 from Möbius planes, odd q only)",
+    "https://www.alphaxiv.org/abs/2611.covering-arrays-strength-bounds (Sitjar 2026 preprint, v=5,6 strength-4 ranges)",
+    "https://github.com/tns-research/covering-array-records",
+    "https://arxiv.org/abs/2510.17596 (Hiess-Kampel, CAN determinations)"
+  ]
+}

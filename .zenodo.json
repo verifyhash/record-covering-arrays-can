@@ -1,0 +1,29 @@
+{
+  "title": "New Upper Bounds for Covering Arrays CAN(4, k, 4) (34 <= k <= 45) and CAN(5, 15, 3)",
+  "upload_type": "software",
+  "description": "Nine explicit AGL(1, F_v)-invariant covering arrays with full constant-row multiplicity establishing 13 improved constructive upper bounds on CAN(4, k, 4) for 34 <= k <= 45 (up to 46 rows below the live December 2026 ca-tools catalogue and 60 rows below Colbourn's tables) and CAN(5, 15, 3) <= 831 (11 rows below the published bound 842 and 33 rows below the smallest previously archived explicit array), exhaustively verified across all 212,300,161 required t-tuples.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "covering arrays",
+    "combinatorial designs",
+    "covering array numbers",
+    "finite fields",
+    "affine invariance",
+    "combinatorial interaction testing"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-covering-arrays-can/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
